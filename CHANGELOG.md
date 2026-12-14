@@ -54,6 +54,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- **The Tunnel Link icon.** The plugin now ships the Tunnel Link artwork selected
+  on 2026-12-14 as its root `icon.svg`: two rounded window outlines joined by a
+  dotted tunnel that ends at a teal node. The new `./icon` export exposes that
+  file to package consumers, while the existing top-level `icon` field stays in
+  place.
+
 - **The panel mirror is two steps.** The mirror view used to run as soon as
   the `dry run` box was cleared, and reported the result as one text block. It
   now always plans first, shows one row per file (action, reason, size) and
