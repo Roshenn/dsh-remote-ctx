@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.3.0] — 2026-12-14
+
 ### Changed
 
 - **Relative remote paths mean the workspace.** A tool called from an anchor
